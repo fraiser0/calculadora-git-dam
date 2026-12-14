@@ -18,6 +18,8 @@ public class CalculadoraGit {
         int b = 5;
 
         System.out.println("Suma: " + a + " + " + b + " = " + (a + b));
+        System.out.println("Resta: " + a + " - " + b + " = " + (a - b));
+        System.out.println("Multiplicacion: " + a + " * " + b + " = " + (a * b));
     }
     
 }
